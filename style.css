@@ -230,7 +230,7 @@ form .btn{margin-top:6px}
 @media (max-width:960px){
   :root{--head:66px}
   .nav-toggle{display:block}
-  .nav{position:fixed;inset:var(--head) 0 auto 0;flex-direction:column;align-items:stretch;gap:0;padding:8px 28px 28px;background:rgba(10,10,11,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);max-height:calc(100vh - var(--head));overflow:auto;transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s;font-size:15px}
+  .nav{position:fixed;inset:var(--head) 0 auto 0;flex-direction:column;align-items:stretch;gap:0;padding:8px 28px 28px;background:#0A0A0B;border-bottom:1px solid var(--line);max-height:calc(100vh - var(--head));overflow:auto;transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s;font-size:15px}
   .nav-open .nav{transform:none;opacity:1;visibility:visible}
   .nav a:not(.btn){padding:16px 0;border-bottom:1px solid var(--line)}
   .nav a:not(.btn)::after{display:none}
