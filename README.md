@@ -6,3 +6,5 @@ Besplatan demo predlog sajta koji je izradio [WebGlow Studio](https://webglowstu
 - Rang lista, imena ekipa i tekst pravila su izmišljeni primeri.
 - Fotografije su ilustrativne, sa Unsplash-a (Unsplash License).
 - Sajt je označen sa `noindex`.
+
+Vizit karta (primer, sa vodenim žigom) je u folderu `vizit-karta`.
